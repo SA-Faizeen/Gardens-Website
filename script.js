@@ -6,17 +6,14 @@ let nameError = document.getElementById("nameError");
 let emailError = document.getElementById("emailError");
 let messageError = document.getElementById("messageError");
 const contactForm = document.querySelector(".contact-form");
-
 let errorTimeout = 3000;
-
-document.querySelectorAll(".contact-input").forEach((i) => {
-  i.autocomplete = "off";
-});
 
 // Theme Switcher //
 function applyTheme(theme) {
+  // Sets the "data-theme" attribute in the <html> element to theme
   document.documentElement.setAttribute("data-theme", theme);
 
+  // if the theme argument
   if (theme === "system") {
     document.documentElement.style.colorScheme = "light dark";
   } else {

@@ -256,7 +256,7 @@ nav ul {
 
 .btn-primary {
   background: var(--brand-color-dark);
-  color: #fff;
+  color: light-dark(#fff, #0d1510);
 }
 
 .btn-secondary {
@@ -679,4 +679,8 @@ footer {
       }
     }
   }
+}
+
+.ti {
+  /*  */
 }
